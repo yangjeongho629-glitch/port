@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YEPPI Portfolio | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="YEPPI Home">
+      <img src="로고.png" alt="YEPPI 로고">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="active" href="index.html">Home</a>
+      <a href="project.html">Project</a>
+      <a href="awards.html">Awards</a>
+      <a href="news.html">News</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="웹배너이미지.png" alt="YEPPI 웹 포트폴리오 배너">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Portfolio Archive</p>
+        <h1>나를 소개하는 공간, YEPPI</h1>
+        <p>프로젝트, 수상 기록, 소식까지 한눈에 정리한 개인 웹 포트폴리오입니다.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="project.html">프로젝트 보기</a>
+          <a class="ghost-button" href="#overview">전체 구조 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section structure-section">
+      <div class="section-heading">
+        <p class="eyebrow">Site Map</p>
+        <h2>전체 구조도</h2>
+      </div>
+      <div class="structure-grid">
+        <article>
+          <h3>Home</h3>
+          <p>배너 이미지와 전체 페이지 요약을 보여주는 시작 페이지</p>
+        </article>
+        <article>
+          <h3>Project</h3>
+          <p>캠퍼스 특허 유니버시아드, 운동량 보존 법칙 실험 소개</p>
+        </article>
+        <article>
+          <h3>Awards</h3>
+          <p>참여 경험과 성취를 정리하는 수상 및 활동 기록 페이지</p>
+        </article>
+        <article>
+          <h3>News</h3>
+          <p>최근 업데이트와 포트폴리오 운영 소식을 모아두는 페이지</p>
+        </article>
+      </div>
+      <pre class="file-tree" aria-label="파일 구조도"><code>C:\포트폴리오 연습
+├─ index.html
+├─ project.html
+├─ awards.html
+├─ news.html
+├─ style.css
+├─ script.js
+├─ 로고.png
+└─ 웹배너이미지.png</code></pre>
+    </section>
+
+    <section class="section summary-section">
+      <div class="section-heading">
+        <p class="eyebrow">Contents</p>
+        <h2>포트폴리오 요약</h2>
+      </div>
+      <div class="pinboard">
+        <a class="pin-card tall" href="project.html">
+          <span>Project</span>
+          <h3>캠퍼스 특허 유니버시아드</h3>
+          <p>아이디어를 기술과 권리 관점에서 분석하며 문제 해결 과정을 정리한 프로젝트입니다.</p>
+        </a>
+        <a class="pin-card" href="project.html">
+          <span>Experiment</span>
+          <h3>운동량 보존 법칙 실험</h3>
+          <p>실험 설계, 측정, 분석 과정을 통해 물리 개념을 검증한 탐구 활동입니다.</p>
+        </a>
+        <a class="pin-card accent" href="awards.html">
+          <span>Awards</span>
+          <h3>수상 및 활동 기록</h3>
+          <p>프로젝트 참여 경험과 성과를 차분하게 아카이빙합니다.</p>
+        </a>
+        <a class="pin-card" href="news.html">
+          <span>News</span>
+          <h3>최근 소식</h3>
+          <p>포트폴리오 업데이트와 새로운 활동 소식을 확인할 수 있습니다.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 YEPPI Portfolio. Designed for a clean personal archive.</p>
+  </footer>
+</body>
+</html>
